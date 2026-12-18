@@ -1,79 +1,62 @@
-João Paulo
 
-Estudante de Ciência da Computação | Descomplica Faculdade Digital
+# João Paulo
 
-Atualmente estou no primeiro semestre de Ciência da Computação. Estou desenvolvendo meus conhecimentos em programação e fundamentos da computação, utilizando este espaço para organizar meus estudos, registrar projetos e acompanhar minha evolução acadêmica.
+**Estudante de Ciência da Computação | Descomplica Faculdade Digital**
 
-Sobre mim
+Atualmente estou no primeiro semestre de Ciência da Computação. Utilizo este espaço para organizar meus estudos, compartilhar projetos e acompanhar minha evolução na área de tecnologia.
 
-Tenho interesse pela área de tecnologia e pelo desenvolvimento de software. Estou no início da minha formação e busco aprender por meio de estudos teóricos e projetos práticos.
+## Sobre mim
 
-Este GitHub reúne atividades desenvolvidas durante minha graduação, experimentos com programação e projetos pessoais.
+Tenho interesse em programação e desenvolvimento de software. Estou construindo minha base em Ciência da Computação por meio dos estudos acadêmicos e da prática com pequenos projetos.
 
-Formação acadêmica
+Este repositório reúne atividades desenvolvidas durante minha formação, projetos pessoais e experiências de aprendizado.
 
-Ciência da Computação
-Descomplica Faculdade Digital
+## Formação acadêmica
+
+**Ciência da Computação**  
+Descomplica Faculdade Digital  
 1º semestre
 
-Certificações
+## Certificações
 
-Software Requirements
+**Software Requirements**
 
-Instituição: Descomplica Faculdade Digital
-Carga horária: 160 horas
-Conclusão: Novembro de 2026
-Conhecimentos e ferramentas
+- Instituição: Descomplica Faculdade Digital
+- Carga horária: 160 horas
+- Conclusão: Novembro de 2026
 
-Linguagem de programação
+## Conhecimentos e ferramentas
 
-Python
+- Python
+- Git e GitHub
+- Visual Studio Code
+- Lógica de programação
+- Estruturas condicionais e de repetição
+- Funções, listas e tuplas
+- Manipulação de arquivos e JSON
 
-Ferramentas
+## Projetos
 
-Git
-GitHub
-Visual Studio Code
+### Controle de Gastos Pessoais
 
-Conceitos estudados
+Aplicação desenvolvida em Python para registrar despesas, consultar valores por categoria e calcular o total de gastos.
 
-Lógica de programação
-Estruturas condicionais e de repetição
-Funções
-Listas e tuplas
-Manipulação de arquivos
-Fundamentos de engenharia de software
-Projetos
-Controle de Gastos Pessoais
+Os dados são armazenados em arquivo JSON, permitindo sua recuperação ao iniciar o programa.
 
-Aplicação desenvolvida em Python para cadastro e gerenciamento de despesas pessoais, com armazenamento de informações em arquivo JSON.
+[Ver projeto](projects/jubs/)
 
-Consultar projeto
+## Objetivos
 
-Organização do repositório
-text
-portfolio/
-│
-├── README.md
-│
-├── projects/
-│   └── jubs/
-│       ├── main.py
-│       ├── README.md
-│       └── gastos.json
-│
-├── certificates/
-│
-└── studies/
+- Aprofundar meus conhecimentos em programação.
+- Desenvolver projetos práticos.
+- Aprimorar minha capacidade de resolução de problemas.
+- Conhecer novas tecnologias.
+- Registrar minha evolução durante a graduação.
 
-Objetivos
-Fortalecer minha base em Ciência da Computação.
-Desenvolver minha capacidade de resolver problemas utilizando programação.
-Criar projetos para aplicar os conhecimentos adquiridos.
-Conhecer novas linguagens e ferramentas.
-Registrar minha evolução durante a graduação.
-Contato
+## Contato
 
-GitHub: joaopnarciso-commits
+[GitHub](https://github.com/joaopnarciso-commits)
 
-Este repositório está em constante atualização conforme avanço nos estudos e desenvolvo novos projetos.
+---
+
+*Repositório em constante desenvolvimento, acompanhando minha trajetória acadêmica em Ciência da Computação.*
