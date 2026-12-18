@@ -1,76 +1,79 @@
+João Paulo
 
-<div align="center">
+Estudante de Ciência da Computação | Descomplica Faculdade Digital
 
-# Olá, eu sou João Paulo!
+Atualmente estou no primeiro semestre de Ciência da Computação. Estou desenvolvendo meus conhecimentos em programação e fundamentos da computação, utilizando este espaço para organizar meus estudos, registrar projetos e acompanhar minha evolução acadêmica.
 
-### Estudante de Ciência da Computação
+Sobre mim
 
-Construindo minha jornada na tecnologia, um projeto de cada vez.
+Tenho interesse pela área de tecnologia e pelo desenvolvimento de software. Estou no início da minha formação e busco aprender por meio de estudos teóricos e projetos práticos.
 
-![Status](https://img.shields.io/badge/Status-Estudante-16a34a?style=for-the-badge)
-![Curso](https://img.shields.io/badge/Curso-Ciência%20da%20Computação-2563eb?style=for-the-badge)
+Este GitHub reúne atividades desenvolvidas durante minha graduação, experimentos com programação e projetos pessoais.
 
-</div>
+Formação acadêmica
 
----
+Ciência da Computação
+Descomplica Faculdade Digital
+1º semestre
 
-## Sobre mim
+Certificações
 
-Sou estudante de **Ciência da Computação** na
-**Descomplica Faculdade Digital**, atualmente no primeiro
-semestre da graduação.
+Software Requirements
 
-Tenho interesse em programação, desenvolvimento de software,
-engenharia de software e tecnologia.
+Instituição: Descomplica Faculdade Digital
+Carga horária: 160 horas
+Conclusão: Novembro de 2026
+Conhecimentos e ferramentas
 
-Utilizo este GitHub para documentar meus estudos, compartilhar
-projetos e acompanhar minha evolução acadêmica.
+Linguagem de programação
 
-## Formação e certificações
+Python
 
-**Descomplica Faculdade Digital**
+Ferramentas
 
-- Graduação: Ciência da Computação
-- Período: 1º semestre
+Git
+GitHub
+Visual Studio Code
 
-**Microcertificado: Software Requirements**
+Conceitos estudados
 
-- Carga horária: 160 horas
-- Instituição: Descomplica Faculdade Digital
-- Conclusão: Novembro de 2026
+Lógica de programação
+Estruturas condicionais e de repetição
+Funções
+Listas e tuplas
+Manipulação de arquivos
+Fundamentos de engenharia de software
+Projetos
+Controle de Gastos Pessoais
 
+Aplicação desenvolvida em Python para cadastro e gerenciamento de despesas pessoais, com armazenamento de informações em arquivo JSON.
 
-## Tecnologias e ferramentas
+Consultar projeto
 
-<div align="center">
+Organização do repositório
+text
+portfolio/
+│
+├── README.md
+│
+├── projects/
+│   └── jubs/
+│       ├── main.py
+│       ├── README.md
+│       └── gastos.json
+│
+├── certificates/
+│
+└── studies/
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+Objetivos
+Fortalecer minha base em Ciência da Computação.
+Desenvolver minha capacidade de resolver problemas utilizando programação.
+Criar projetos para aplicar os conhecimentos adquiridos.
+Conhecer novas linguagens e ferramentas.
+Registrar minha evolução durante a graduação.
+Contato
 
-</div>
+GitHub: joaopnarciso-commits
 
-## Projetos em Python
-
-Estou desenvolvendo projetos utilizando Python
-para praticar lógica de programação, resolução de problemas
-e fundamentos da computação.
-
-Confira meus repositórios:
-
-[![GitHub](https://img.shields.io/badge/Ver_meus_projetos-181717?style=for-the-badge&logo=github)](https://github.com/joaopnarciso-commits?tab=repositories)
-
-## Objetivos
-
-- Desenvolver uma base sólida em Ciência da Computação.
-- Aprimorar minha lógica de programação.
-- Criar projetos práticos.
-- Aprender novas tecnologias.
-- Evoluir continuamente.
-
----
-
-<div align="center">
-
-</div>
+Este repositório está em constante atualização conforme avanço nos estudos e desenvolvo novos projetos.
