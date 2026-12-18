@@ -1,4 +1,18 @@
-gastos = []
+import json
+import os
+
+def carregar_gastos():
+    if os.path.exists("gastos.json"):
+        with open("gastos.json", "r", encoding="utf-8") as arquivo:
+            return json.load(arquivo)
+
+    return []
+
+def salvar_gastos():
+    with open("gastos.json", "w", encoding="utf-8") as arquivo:
+        json.dump(gastos, arquivo, indent=4, ensure_ascii=False)
+
+gastos = carregar_gastos()
 
 def mostrar_menu():
     print("""
@@ -27,7 +41,10 @@ while True:
 
     if ler_opcao == "0":
         print("até logo!")
+        salvar_gastos()
+        print("Dados salvos. Até logo!")
         break
+
     elif ler_opcao == "1":
         descricao = input("descrição: ")
         valor = float(input("informe o valor do gasto: "))
@@ -50,6 +67,8 @@ while True:
             else:
                 print("gasto baixo!")
             gastos.append((descricao, valor, categoria))
+            salvar_gastos()
+            print("Gasto cadastrado e salvo com sucesso!")
 
     elif ler_opcao == "2":
         if len(gastos) == 0:
