@@ -8,7 +8,7 @@ O Controle de Gastos Pessoais é um projeto desenvolvido em Python com o objetiv
 
 A aplicação funciona pelo terminal e permite cadastrar gastos, consultar despesas registradas e acompanhar valores por categoria.
 
-⚙️ Funcionalidades
+ Funcionalidades
 Cadastrar gastos com descrição, valor e categoria.
 Listar todos os gastos cadastrados.
 Calcular o total das despesas.
