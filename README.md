@@ -39,25 +39,27 @@ projetos e acompanhar minha evolução acadêmica.
 - Instituição: Descomplica Faculdade Digital
 - Conclusão: Novembro de 2026
 
-## 💻 Tecnologias e estudos
+
+## 🐍 Tecnologias e ferramentas
 
 <div align="center">
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 </div>
 
-## 🚀 Projetos
+## 🚀 Meus projetos em Python
 
-| Projeto | Descrição |
-|---|---|
-| Projects | Meu repositório de estudos e desenvolvimento |
+Estou desenvolvendo projetos utilizando Python
+para praticar lógica de programação, resolução de problemas
+e fundamentos da computação.
 
-[🔗 Acessar meus projetos](https://github.com/joaopnarciso-commits)
+Confira meus repositórios:
+
+[![GitHub](https://img.shields.io/badge/Ver_meus_projetos-181717?style=for-the-badge&logo=github)](https://github.com/joaopnarciso-commits?tab=repositories)
 
 ## 🎯 Objetivos
 
@@ -70,11 +72,5 @@ projetos e acompanhar minha evolução acadêmica.
 ---
 
 <div align="center">
-
-### 📫 Vamos nos conectar?
-
-[![GitHub](https://img.shields.io/badge/GitHub-joaopnarciso--commits-181717?style=for-the-badge&logo=github)](https://github.com/joaopnarciso-commits)
-
-⭐ Obrigado por visitar meu perfil!
 
 </div>
