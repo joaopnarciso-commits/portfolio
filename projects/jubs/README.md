@@ -1,36 +1,54 @@
- Controle de Gastos Pessoais
+Controle de Gastos Pessoais
 
-!Python !Status
+Projeto desenvolvido em Python com o objetivo de praticar lógica de programação e criar uma aplicação simples para gerenciamento de despesas pessoais.
 
- Sobre o projeto
+O programa funciona pelo terminal e permite registrar gastos, consultar despesas cadastradas e acompanhar os valores por categoria. Os dados são armazenados em um arquivo JSON, permitindo que as informações permaneçam salvas mesmo após o encerramento da aplicação.
 
-O Controle de Gastos Pessoais é um projeto desenvolvido em Python com o objetivo de praticar lógica de programação e desenvolver um sistema simples para gerenciamento de despesas.
-
-A aplicação funciona pelo terminal e permite cadastrar gastos, consultar despesas registradas e acompanhar valores por categoria.
-
- Funcionalidades
-Cadastrar gastos com descrição, valor e categoria.
-Listar todos os gastos cadastrados.
-Calcular o total das despesas.
-Consultar gastos agrupados por categoria.
-Classificar despesas em baixas, médias e altas.
-Validar campos obrigatórios e valores positivos.
- Tecnologias utilizadas
+Funcionalidades
+Cadastro de despesas com descrição, valor e categoria.
+Listagem dos gastos registrados.
+Cálculo do valor total das despesas.
+Consulta dos gastos separados por categoria.
+Classificação dos gastos em baixo, médio e alto.
+Validação de campos obrigatórios e valores positivos.
+Armazenamento dos dados em arquivo JSON.
+Recuperação automática dos dados ao iniciar o programa.
+Tecnologias utilizadas
 Python 3
-Estruturas de dados: listas e tuplas.
-Funções.
+Biblioteca json para armazenamento e leitura dos dados.
+Biblioteca os para manipulação de caminhos e verificação de arquivos.
+Conceitos aplicados
+
+Durante o desenvolvimento, foram utilizados conceitos fundamentais de programação:
+
+Variáveis e tipos de dados.
+Listas e tuplas.
+Funções e parâmetros.
 Estruturas condicionais.
 Laços de repetição.
-Entrada e saída de dados pelo terminal.
-  Como executar
-Instale o Python 3.
-Faça o download ou clone este repositório.
+Manipulação de arquivos.
+Conversão e armazenamento de dados em JSON.
+Organização e reutilização de código.
+Estrutura do projeto
+text
+jubs/
+├── main.py
+├── README.md
+└── gastos.json
+
+
+O arquivo gastos.json é criado automaticamente quando os dados são salvos pela primeira vez.
+
+Como executar
+
+É necessário ter o Python 3 instalado no computador.
+
 Abra o terminal na pasta do projeto.
-Execute:
+Execute o comando:
 bash
 python main.py
 
-  Menu da aplicação
+Menu da aplicação
 text
 1 - cadastrar gasto
 2 - listar gastos
@@ -38,26 +56,24 @@ text
 4 - ver por categoria
 0 - sair
 
-  Conhecimentos praticados
+Armazenamento dos dados
 
-Este projeto foi desenvolvido como parte da minha jornada de aprendizado em Ciência da Computação.
+Os gastos são armazenados localmente no arquivo gastos.json, utilizando o formato JSON.
 
-Durante o desenvolvimento, pratiquei:
+Ao iniciar a aplicação, os registros anteriores são carregados automaticamente. Quando um novo gasto é cadastrado, as informações são atualizadas no arquivo.
 
-Organização de código utilizando funções.
-Manipulação de listas e tuplas.
-Processamento e cálculo de valores.
-Estruturas de decisão e repetição.
-Validação de entradas do usuário.
-  Próximas melhorias
-Armazenar os gastos em um arquivo para não perder os dados ao fechar o programa.
-Implementar tratamento de entradas inválidas.
-Permitir editar e excluir despesas.
-Melhorar a organização das categorias.
-Criar relatórios financeiros.
+Melhorias futuras
 
-Desenvolvido por João Paulo
+Algumas funcionalidades que pretendo implementar conforme avançar nos estudos:
 
-Estudante de Ciência da Computação | Descomplica Faculdade Digital
+Permitir editar e excluir gastos.
+Melhorar o tratamento de entradas inválidas.
+Implementar filtros por período.
+Criar relatórios de despesas.
+Desenvolver uma interface gráfica.
 
-Este projeto representa uma etapa da minha evolução em programação com Python.
+Autor: João Paulo
+
+Estudante de Ciência da Computação — Descomplica Faculdade Digital.
+
+Projeto desenvolvido como parte dos estudos práticos de programação em Python.
