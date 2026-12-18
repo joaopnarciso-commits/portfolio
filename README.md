@@ -1,9 +1,9 @@
 
 <div align="center">
 
-# 👋 Olá, eu sou João Paulo!
+# Olá, eu sou João Paulo!
 
-### 🎓 Estudante de Ciência da Computação
+### Estudante de Ciência da Computação
 
 Construindo minha jornada na tecnologia, um projeto de cada vez.
 
@@ -14,7 +14,7 @@ Construindo minha jornada na tecnologia, um projeto de cada vez.
 
 ---
 
-## 👨‍💻 Sobre mim
+## Sobre mim
 
 Sou estudante de **Ciência da Computação** na
 **Descomplica Faculdade Digital**, atualmente no primeiro
@@ -26,7 +26,7 @@ engenharia de software e tecnologia.
 Utilizo este GitHub para documentar meus estudos, compartilhar
 projetos e acompanhar minha evolução acadêmica.
 
-## 🎓 Formação e certificações
+## Formação e certificações
 
 **Descomplica Faculdade Digital**
 
@@ -40,7 +40,7 @@ projetos e acompanhar minha evolução acadêmica.
 - Conclusão: Novembro de 2026
 
 
-## 🐍 Tecnologias e ferramentas
+## Tecnologias e ferramentas
 
 <div align="center">
 
@@ -51,7 +51,7 @@ projetos e acompanhar minha evolução acadêmica.
 
 </div>
 
-## 🚀 Meus projetos em Python
+## Projetos em Python
 
 Estou desenvolvendo projetos utilizando Python
 para praticar lógica de programação, resolução de problemas
@@ -61,7 +61,7 @@ Confira meus repositórios:
 
 [![GitHub](https://img.shields.io/badge/Ver_meus_projetos-181717?style=for-the-badge&logo=github)](https://github.com/joaopnarciso-commits?tab=repositories)
 
-## 🎯 Objetivos
+## Objetivos
 
 - Desenvolver uma base sólida em Ciência da Computação.
 - Aprimorar minha lógica de programação.
