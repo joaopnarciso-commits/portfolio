@@ -67,7 +67,7 @@ Confira meus repositórios:
 - Aprimorar minha lógica de programação.
 - Criar projetos práticos.
 - Aprender novas tecnologias.
-- Evoluir continuamente como desenvolvedor.
+- Evoluir continuamente.
 
 ---
 
