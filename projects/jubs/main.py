@@ -1,15 +1,18 @@
 import json
 import os
 
+PASTA_PROJETO = os.path.dirname(os.path.abspath(__file__))
+ARQUIVO_GASTOS = os.path.join(PASTA_PROJETO, "gastos.json")
+
 def carregar_gastos():
-    if os.path.exists("gastos.json"):
-        with open("gastos.json", "r", encoding="utf-8") as arquivo:
+    if os.path.exists(ARQUIVO_GASTOS):
+        with open(ARQUIVO_GASTOS, "r", encoding="utf-8") as arquivo:
             return json.load(arquivo)
 
     return []
 
 def salvar_gastos():
-    with open("gastos.json", "w", encoding="utf-8") as arquivo:
+    with open(ARQUIVO_GASTOS, "w", encoding="utf-8") as arquivo:
         json.dump(gastos, arquivo, indent=4, ensure_ascii=False)
 
 gastos = carregar_gastos()
